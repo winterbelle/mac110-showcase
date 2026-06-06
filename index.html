@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MAC 110 I.S. Showcase</title>
+        <style>
+            *{
+                margin:0;
+                padding:0;
+                box-sizing:border-box;
+            }
+
+            body{
+                font-family: Arial, sans-serif;
+                background: linear-gradient(135deg,#fff6ef,#ffe0c7);
+                min-height:100vh;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                padding:40px;
+                overflow-y:auto;
+                overflow-x:hidden;
+            }
+
+            .container{
+                max-width:800px;
+                background:white;
+                padding:50px;
+                border-radius:20px;
+                box-shadow:0 10px 30px rgba(0,0,0,.15);
+                text-align:center;
+            }
+
+            .badge{
+                display:inline-block;
+                background:#d40000;
+                color:white;
+                padding:10px 20px;
+                border-radius:50px;
+                font-weight:bold;
+                margin-bottom:20px;
+            }
+
+            h1{
+                font-size:3rem;
+                color:#d40000;
+                margin-bottom:20px;
+            }
+
+            .tagline{
+                font-size:1.8rem;
+                color:#111;
+                margin-bottom:30px;
+            }
+
+            .description{
+                font-size:1.1rem;
+                line-height:1.8;
+                color:#444;
+                margin-bottom:30px;
+            }
+
+            .event-info{
+                background:#fff3eb;
+                padding:25px;
+                border-radius:15px;
+                margin:30px 0;
+            }
+
+            .event-info p{
+                margin:10px 0;
+                font-size:1.2rem;
+            }
+
+            .cta{
+                font-size:1.5rem;
+                font-weight:bold;
+                color:#d40000;
+                margin-top:20px;
+            }
+
+            #tv-start{
+                position:fixed;
+                top:50%;
+                left:50%;
+
+                width:0;
+                height:4px;
+
+                transform:translate(-50%,-50%);
+
+                background:white;
+                box-shadow:0 0 40px white;
+
+                z-index:9999;
+                pointer-events:none;
+
+                animation:tvOn 1.5s ease forwards;
+            }
+
+            @keyframes tvOn{
+
+                0%{
+                    width:0;
+                    height:4px;
+                    opacity:1;
+                }
+
+                50%{
+                    width:100vw;
+                    height:4px;
+                }
+
+                80%{
+                    width:100vw;
+                    height:100vh;
+                    background:white;
+                }
+
+                100%{
+                    opacity:0;
+                    visibility:hidden;
+                }
+            }
+
+            .container{
+                opacity:0;
+                animation:showContent .8s ease forwards;
+                animation-delay:1.2s;
+            }
+
+            @keyframes showContent{
+                from{
+                    opacity:0;
+                    transform:translateY(20px);
+                }
+
+                to{
+                    opacity:1;
+                    transform:translateY(0);
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div id="tv-start"></div>
+
+        <div class="container">
+            <div class="badge">MAC 110 PRESENTS</div>
+
+            <h1>The Information Systems Showcase</h1>
+
+            <h2 class="tagline">
+            From Idea to Interface
+            </h2>
+
+            <img src="./app-logos.png" alt="App Logos" style="width:100%;max-width:600px;margin-bottom:30px;">
+
+            <p class="description">
+            Come explore the projects created by MAC 110 students this semester.
+            See how students transformed ideas into working applications, ask
+            questions about the development process, and discover what you'll
+            be building when you take the course.
+            </p>
+
+            <div class="event-info">
+                <p>📅 <strong>June 10, 2026</strong></p>
+                <p>📍 <strong>B-307</strong></p>
+                <p>⏰ <strong>5:45 PM - 7:00 PM</strong></p>
+            </div>
+
+            <p class="cta">
+            ✨ See the apps. Meet the developers. Meet the Professor. Meet Alumni. Get inspired. ✨
+            </p>
+        </div>
+    </body>
+</html>
